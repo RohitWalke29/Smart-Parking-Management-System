@@ -2,6 +2,7 @@
 
 A web-based parking management system designed to simplify vehicle management, parking slot booking, and parking administration through a centralized platform.
 
+
 ---
 
 ## 📖 Overview
