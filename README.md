@@ -384,3 +384,40 @@ If you find this project useful or interesting, consider giving it a ⭐ on GitH
 ### 🚀 Built With
 
 **Java • J2EE • JSP • Servlets • JDBC • MySQL • HTML • CSS • JavaScript • Apache Tomcat**
+
+---
+
+## 📸 Application Screenshots
+
+### 1. Login Page
+![Login Page](Screenshot%20(2).png)
+
+### 2. Registration Page
+![Registration Page](Screenshot%20(3).png)
+
+### 3. User Dashboard
+![User Dashboard](Screenshot%20(4).png)
+
+### 4. Vehicle Management
+![Vehicle Management](Screenshot%20(5).png)
+
+### 5. Parking Slot Availability
+![Parking Slots](Screenshot%20(6).png)
+
+### 6. Booking Page
+![Booking Page](Screenshot%20(7).png)
+
+### 7. Booking History
+![Booking History](Screenshot%20(8).png)
+
+### 8. Payment Page
+![Payment Page](Screenshot%20(9).png)
+
+### 9. Admin Login
+![Admin Login](Screenshot%20(10).png)
+
+### 10. Admin Dashboard
+![Admin Dashboard](Screenshot%20(11).png)
+
+### 11. Reports
+![Reports](Screenshot%20(12).png)
